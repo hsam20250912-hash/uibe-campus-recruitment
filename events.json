@@ -1,19 +1,20 @@
 {
   "meta": {
     "title": "贸大秋招宣讲日历",
-    "last_updated": "2026-11-29T06:25:58+08:00",
+    "last_updated": "2026-11-30T06:35:32+08:00",
     "timezone": "Asia/Shanghai",
     "official_source": "https://career.uibe.edu.cn/front/channel.jspa?channelId=766&parentId=625",
-    "source_status": "官方渠道同步正常",
-    "records": 46,
-    "data_digest": "31cf86b5e238daac",
+    "source_status": "部分页面抓取异常，已保留可用数据",
+    "records": 42,
+    "data_digest": "e9ec591f0ab6568c",
     "change_summary": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "added": 0,
       "updated": 0,
       "removed": 0,
       "details": [
-        "今日暂未发现新增或改期信息"
+        "今日暂未发现新增或改期信息",
+        "第 15 页抓取失败：ValueError"
       ]
     },
     "notes": [
@@ -22,74 +23,6 @@
     ]
   },
   "events": [
-    {
-      "id": "uibe-2107460796819771393",
-      "title": "深圳能源2027届秋季校园招聘宣讲会",
-      "company": "深圳能源集团股份有限公司",
-      "start": "2026-10-15T09:30:00+08:00",
-      "end": "2026-10-15T11:30:00+08:00",
-      "location": "求真楼401A",
-      "format": "线下",
-      "source_name": "对外经济贸易大学招生就业处",
-      "source_url": "https://career.uibe.edu.cn/front/zph.jspa?tid=2107460796819771393",
-      "source_type": "official",
-      "confirmation": "官方已核验",
-      "event_state": "scheduled",
-      "is_financial": false,
-      "published_at": "2026-10-08T08:53:20+08:00",
-      "updated_at": "2026-10-08T08:53:20+08:00"
-    },
-    {
-      "id": "uibe-2108468844707254274",
-      "title": "黑龙江选调生招录宣讲会",
-      "company": "黑龙江省委组织部",
-      "start": "2026-10-15T10:00:00+08:00",
-      "end": "2026-10-15T11:30:00+08:00",
-      "location": "求真楼319",
-      "format": "线下",
-      "source_name": "对外经济贸易大学招生就业处",
-      "source_url": "https://career.uibe.edu.cn/front/zph.jspa?tid=2108468844707254274",
-      "source_type": "official",
-      "confirmation": "官方已核验",
-      "event_state": "scheduled",
-      "is_financial": false,
-      "published_at": "2026-10-09T16:05:20+08:00",
-      "updated_at": "2026-10-09T16:05:20+08:00"
-    },
-    {
-      "id": "uibe-2095472990266376193",
-      "title": "珠海万达商管Ⅰ银翼投资2027届校园招聘",
-      "company": "珠海万达商业管理集团股份有限公司",
-      "start": "2026-10-15T18:30:00+08:00",
-      "end": "2026-10-15T20:30:00+08:00",
-      "location": "求真楼一层招聘大厅",
-      "format": "线下",
-      "source_name": "对外经济贸易大学招生就业处",
-      "source_url": "https://career.uibe.edu.cn/front/zph.jspa?tid=2095472990266376193",
-      "source_type": "official",
-      "confirmation": "官方已核验",
-      "event_state": "scheduled",
-      "is_financial": true,
-      "published_at": "2026-09-04T08:29:31+08:00",
-      "updated_at": "2026-09-04T08:29:31+08:00"
-    },
-    {
-      "id": "uibe-2097642072956780546",
-      "title": "珠海格力电器2027届秋季校园宣讲会",
-      "company": "珠海格力电器股份有限公司",
-      "start": "2026-10-15T18:30:00+08:00",
-      "end": "2026-10-15T20:30:00+08:00",
-      "location": "求真楼319",
-      "format": "线下",
-      "source_name": "对外经济贸易大学招生就业处",
-      "source_url": "https://career.uibe.edu.cn/front/zph.jspa?tid=2097642072956780546",
-      "source_type": "official",
-      "confirmation": "官方已核验",
-      "event_state": "scheduled",
-      "is_financial": false,
-      "published_at": "2026-09-10T15:09:46+08:00",
-      "updated_at": "2026-09-10T15:09:46+08:00"
-    },
     {
       "id": "uibe-2108013861989847041",
       "title": "海关系统2027年度国考考录宣讲会",
