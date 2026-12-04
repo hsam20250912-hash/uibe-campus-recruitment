@@ -1,19 +1,19 @@
 {
   "meta": {
     "title": "贸大秋招宣讲日历",
-    "last_updated": "2026-12-04T01:58:03+08:00",
+    "last_updated": "2026-12-05T07:03:53+08:00",
     "timezone": "Asia/Shanghai",
     "official_source": "https://career.uibe.edu.cn/front/channel.jspa?channelId=766&parentId=625",
     "source_status": "官方渠道同步正常",
-    "records": 35,
-    "data_digest": "feb2fe02050570e4",
+    "records": 31,
+    "data_digest": "ac5802138976f758",
     "change_summary": {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "added": 0,
-      "updated": 0,
+      "updated": 1,
       "removed": 0,
       "details": [
-        "今日暂未发现新增或改期信息"
+        "更新：天津银行2026年宣讲会"
       ]
     },
     "notes": [
@@ -22,74 +22,6 @@
     ]
   },
   "events": [
-    {
-      "id": "uibe-2110570497614876673",
-      "title": "国家税务总局杭州市税务局2027年公务员招录宣讲会",
-      "company": "国家税务总局杭州市税务局",
-      "start": "2026-10-20T09:30:00+08:00",
-      "end": "2026-10-20T11:30:00+08:00",
-      "location": "求真楼一层招聘大厅",
-      "format": "线下",
-      "source_name": "对外经济贸易大学招生就业处",
-      "source_url": "https://career.uibe.edu.cn/front/zph.jspa?tid=2110570497614876673",
-      "source_type": "official",
-      "confirmation": "官方已核验",
-      "event_state": "scheduled",
-      "is_financial": false,
-      "published_at": "2026-10-15T11:25:13+08:00",
-      "updated_at": "2026-10-15T11:25:13+08:00"
-    },
-    {
-      "id": "uibe-2100840504596951042",
-      "title": "中粮集团2027届校园招聘宣讲会",
-      "company": "中粮集团有限公司",
-      "start": "2026-10-20T14:00:00+08:00",
-      "end": "2026-10-20T15:00:00+08:00",
-      "location": "求真楼319",
-      "format": "线下",
-      "source_name": "对外经济贸易大学招生就业处",
-      "source_url": "https://career.uibe.edu.cn/front/zph.jspa?tid=2100840504596951042",
-      "source_type": "official",
-      "confirmation": "官方已核验",
-      "event_state": "scheduled",
-      "is_financial": false,
-      "published_at": "2026-10-16T18:24:02+08:00",
-      "updated_at": "2026-10-16T18:24:02+08:00"
-    },
-    {
-      "id": "uibe-2097558786553200641",
-      "title": "天职国际-2027校园宣讲会",
-      "company": "天职国际会计师事务所（特殊普通合伙）",
-      "start": "2026-10-20T18:30:00+08:00",
-      "end": "2026-10-20T20:30:00+08:00",
-      "location": "求真楼319",
-      "format": "线下",
-      "source_name": "对外经济贸易大学招生就业处",
-      "source_url": "https://career.uibe.edu.cn/front/zph.jspa?tid=2097558786553200641",
-      "source_type": "official",
-      "confirmation": "官方已核验",
-      "event_state": "scheduled",
-      "is_financial": true,
-      "published_at": "2026-09-11T10:47:04+08:00",
-      "updated_at": "2026-09-11T10:47:04+08:00"
-    },
-    {
-      "id": "uibe-2103022445601558529",
-      "title": "致汇金服 X-MOTORS海外管培生宣讲会",
-      "company": "北京致汇金服互联网服务有限公司",
-      "start": "2026-10-20T19:00:00+08:00",
-      "end": "2026-10-20T20:30:00+08:00",
-      "location": "求真楼一层招聘大厅",
-      "format": "线下",
-      "source_name": "对外经济贸易大学招生就业处",
-      "source_url": "https://career.uibe.edu.cn/front/zph.jspa?tid=2103022445601558529",
-      "source_type": "official",
-      "confirmation": "官方已核验",
-      "event_state": "scheduled",
-      "is_financial": false,
-      "published_at": "2026-10-16T15:49:50+08:00",
-      "updated_at": "2026-10-16T15:49:50+08:00"
-    },
     {
       "id": "uibe-2102304916465831937",
       "title": "上海银行2027届校园招聘宣讲会",
@@ -604,9 +536,9 @@
       "id": "uibe-2126129903920332801",
       "title": "天津银行2026年宣讲会",
       "company": "天津银行股份有限公司北京分行",
-      "start": "2026-12-10T09:30:00+08:00",
-      "end": "2026-12-10T11:30:00+08:00",
-      "location": "求真楼319",
+      "start": "2026-12-10T14:30:00+08:00",
+      "end": "2026-12-10T16:30:00+08:00",
+      "location": "求真楼401A",
       "format": "线下",
       "source_name": "对外经济贸易大学招生就业处",
       "source_url": "https://career.uibe.edu.cn/front/zph.jspa?tid=2126129903920332801",
@@ -614,8 +546,8 @@
       "confirmation": "官方已核验",
       "event_state": "scheduled",
       "is_financial": true,
-      "published_at": "2026-11-30T08:38:01+08:00",
-      "updated_at": "2026-11-30T08:38:01+08:00"
+      "published_at": "2026-12-04T15:20:35+08:00",
+      "updated_at": "2026-12-04T15:20:35+08:00"
     }
   ]
 }
