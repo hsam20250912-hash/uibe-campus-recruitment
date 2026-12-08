@@ -1,19 +1,19 @@
 {
   "meta": {
     "title": "贸大秋招宣讲日历",
-    "last_updated": "2026-12-07T06:42:31+08:00",
+    "last_updated": "2026-12-08T12:53:11+08:00",
     "timezone": "Asia/Shanghai",
     "official_source": "https://career.uibe.edu.cn/front/channel.jspa?channelId=766&parentId=625",
     "source_status": "官方渠道同步正常",
-    "records": 25,
-    "data_digest": "6f5b679cdb390b30",
+    "records": 24,
+    "data_digest": "f7553649786a87d8",
     "change_summary": {
-      "date": "2026-12-07",
-      "added": 0,
+      "date": "2026-12-08",
+      "added": 1,
       "updated": 0,
       "removed": 0,
       "details": [
-        "今日暂未发现新增或改期信息"
+        "新增：国家外汇管理局中央外汇业务中心2027年度应届生校园宣讲会"
       ]
     },
     "notes": [
@@ -22,40 +22,6 @@
     ]
   },
   "events": [
-    {
-      "id": "uibe-2110626719290429442",
-      "title": "中国信达资产管理股份有限公司 2027年度校园招聘宣讲会",
-      "company": "中国信达资产管理股份有限公司",
-      "start": "2026-10-23T14:30:00+08:00",
-      "end": "2026-10-23T16:30:00+08:00",
-      "location": "求真楼一层招聘大厅",
-      "format": "线下",
-      "source_name": "对外经济贸易大学招生就业处",
-      "source_url": "https://career.uibe.edu.cn/front/zph.jspa?tid=2110626719290429442",
-      "source_type": "official",
-      "confirmation": "官方已核验",
-      "event_state": "scheduled",
-      "is_financial": true,
-      "published_at": "2026-10-16T16:43:01+08:00",
-      "updated_at": "2026-10-16T16:43:01+08:00"
-    },
-    {
-      "id": "uibe-2108041272110419969",
-      "title": "兴业银行北京分行2027校园招聘宣讲会",
-      "company": "兴业银行股份有限公司北京分行",
-      "start": "2026-10-23T18:30:00+08:00",
-      "end": "2026-10-23T20:30:00+08:00",
-      "location": "求真楼一层招聘大厅",
-      "format": "线下",
-      "source_name": "对外经济贸易大学招生就业处",
-      "source_url": "https://career.uibe.edu.cn/front/zph.jspa?tid=2108041272110419969",
-      "source_type": "official",
-      "confirmation": "官方已核验",
-      "event_state": "scheduled",
-      "is_financial": true,
-      "published_at": "2026-10-08T14:46:33+08:00",
-      "updated_at": "2026-10-08T14:46:33+08:00"
-    },
     {
       "id": "uibe-2109546755690401793",
       "title": "北汽福田汽车股份有限公司2027年校园宣讲会",
@@ -446,6 +412,23 @@
       "is_financial": true,
       "published_at": "2026-12-04T15:20:35+08:00",
       "updated_at": "2026-12-04T15:20:35+08:00"
+    },
+    {
+      "id": "uibe-2129091992490196993",
+      "title": "国家外汇管理局中央外汇业务中心2027年度应届生校园宣讲会",
+      "company": "国家外汇管理局中央外汇业务中心",
+      "start": "2026-12-14T18:30:00+08:00",
+      "end": "2026-12-14T20:30:00+08:00",
+      "location": "求真楼一层招聘大厅",
+      "format": "线下",
+      "source_name": "对外经济贸易大学招生就业处",
+      "source_url": "https://career.uibe.edu.cn/front/zph.jspa?tid=2129091992490196993",
+      "source_type": "official",
+      "confirmation": "官方已核验",
+      "event_state": "scheduled",
+      "is_financial": false,
+      "published_at": "2026-12-07T09:51:47+08:00",
+      "updated_at": "2026-12-07T09:51:47+08:00"
     }
   ]
 }
