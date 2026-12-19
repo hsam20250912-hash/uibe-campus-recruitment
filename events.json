@@ -1,20 +1,19 @@
 {
   "meta": {
     "title": "贸大秋招宣讲日历",
-    "last_updated": "2026-12-19T04:24:45+08:00",
+    "last_updated": "2026-12-20T03:38:22+08:00",
     "timezone": "Asia/Shanghai",
     "official_source": "https://career.uibe.edu.cn/front/channel.jspa?channelId=766&parentId=625",
-    "source_status": "部分页面抓取异常，已保留可用数据",
+    "source_status": "官方渠道同步正常",
     "records": 18,
     "data_digest": "3a43481264319137",
     "change_summary": {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "added": 0,
       "updated": 0,
       "removed": 0,
       "details": [
-        "今日暂未发现新增或改期信息",
-        "第 11 页抓取失败：ValueError"
+        "今日暂未发现新增或改期信息"
       ]
     },
     "notes": [
