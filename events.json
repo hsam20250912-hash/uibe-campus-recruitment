@@ -1,14 +1,14 @@
 {
   "meta": {
     "title": "贸大秋招宣讲日历",
-    "last_updated": "2026-12-28T04:29:06+08:00",
+    "last_updated": "2026-12-29T08:33:32+08:00",
     "timezone": "Asia/Shanghai",
     "official_source": "https://career.uibe.edu.cn/front/channel.jspa?channelId=766&parentId=625",
     "source_status": "官方渠道同步正常",
-    "records": 14,
-    "data_digest": "b31e9638ade61896",
+    "records": 12,
+    "data_digest": "de0bdf325a202b79",
     "change_summary": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "added": 0,
       "updated": 0,
       "removed": 0,
@@ -22,40 +22,6 @@
     ]
   },
   "events": [
-    {
-      "id": "uibe-2117158713247674369",
-      "title": "思爱普（中国）有限公司2026年校园宣讲会",
-      "company": "思爱普（中国）有限公司",
-      "start": "2026-11-13T10:00:00+08:00",
-      "end": "2026-11-13T11:30:00+08:00",
-      "location": "https://v.wjx.cn/vm/Pd79XJs.aspx",
-      "format": "线上",
-      "source_name": "对外经济贸易大学招生就业处",
-      "source_url": "https://career.uibe.edu.cn/front/zph.jspa?tid=2117158713247674369",
-      "source_type": "official",
-      "confirmation": "官方已核验",
-      "event_state": "scheduled",
-      "is_financial": false,
-      "published_at": "2026-11-02T17:19:57+08:00",
-      "updated_at": "2026-11-02T17:19:57+08:00"
-    },
-    {
-      "id": "uibe-2112797429232373761",
-      "title": "德硕管理咨询（上海）有限公司2027届校园招聘",
-      "company": "德硕管理咨询（上海）有限公司",
-      "start": "2026-11-13T18:30:00+08:00",
-      "end": "2026-11-13T20:30:00+08:00",
-      "location": "求真楼401A",
-      "format": "线下",
-      "source_name": "对外经济贸易大学招生就业处",
-      "source_url": "https://career.uibe.edu.cn/front/zph.jspa?tid=2112797429232373761",
-      "source_type": "official",
-      "confirmation": "官方已核验",
-      "event_state": "scheduled",
-      "is_financial": false,
-      "published_at": "2026-11-09T17:16:08+08:00",
-      "updated_at": "2026-11-09T17:16:08+08:00"
-    },
     {
       "id": "uibe-2122481200735002626",
       "title": "“惠”就业课堂（第49期）——“宏志助航”2027北京市公务员考试公告解读",
